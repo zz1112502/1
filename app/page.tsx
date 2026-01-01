@@ -1,7 +1,10 @@
+import Fireworks from '@/components/Fireworks';
+
 export default function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-center gap-8 py-32 px-16 bg-white dark:bg-black">
+      <Fireworks />
+      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-center gap-8 py-32 px-16 bg-white dark:bg-black" style={{ zIndex: 10, position: 'relative' }}>
         <svg
           viewBox="0 0 69 26"
           fill="none"
@@ -40,8 +43,11 @@ export default function Home() {
         </svg>
         <div className="flex flex-col items-center text-center">
           <h1 className="max-w-xs text-2xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            Ready for your first task
+            烟花 Fireworks 🎆
           </h1>
+          <p className="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+            Click anywhere to launch fireworks!
+          </p>
         </div>
       </main>
     </div>
